@@ -21,6 +21,7 @@ Open [the local preview](http://127.0.0.1:8000/). Press Control+C to stop the se
 | File | Purpose |
 | --- | --- |
 | [index.html](index.html) | Profile, skills, project, credentials and contact links |
+| [Taufiq-Rayan-T-Resume.pdf](Taufiq-Rayan-T-Resume.pdf) | Single-page resume shown in the main menu and available to download under About me |
 | [styles.css](styles.css) | Layout, colors, fonts, animations and mobile breakpoints |
 | [script.js](script.js) | Letter animation, skills switch, mobile menu and scroll effects |
 | [mark.svg](mark.svg) | Site icon and header mark |
@@ -29,7 +30,7 @@ Open [the local preview](http://127.0.0.1:8000/). Press Control+C to stop the se
 
 The skill switch reads the list in `index.html`. It also works with the keyboard. Press Escape to return to the introduction. The site honors reduced motion settings.
 
-GitHub Pages serves the root of the `main` branch.
+GitHub Pages serves the root of the `main` branch. To update the resume, replace the PDF in that folder and keep its filename exactly the same. Both links will use the new version.
 
 ## Credits
 

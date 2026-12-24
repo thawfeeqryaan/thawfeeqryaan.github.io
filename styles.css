@@ -253,6 +253,9 @@ h1 {
 .about-inner { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 6vw; }
 .about-copy p, .project-note { font-size: clamp(1.1rem, 1.64vw, 1.65rem); line-height: 1.48; }
 .about-copy p { max-width: 32em; margin-top: 1em; color: #fff; }
+.about-copy .resume-download { margin-top: 1.6rem; color: var(--ink); background: var(--paper); }
+.resume-download span { padding-left: .8em; border-left: 1px solid currentColor; font-size: .78em; letter-spacing: .05em; }
+.resume-download:is(:hover,:focus-visible) { background: var(--lime); outline-color: var(--white); }
 .flower { position: relative; width: min(100%, 460px); justify-self: center; }
 .flower svg { width: 100%; overflow: visible; }
 .petals { transform-origin: center; transform: rotate(var(--spin, -12deg)); }
@@ -365,7 +368,7 @@ footer h2 span { color: var(--blue); }
   }
   .hero.ready nav.open { display: flex; }
   .hero:not(.ready) .masthead { flex-wrap: wrap; }
-  .hero:not(.ready) nav { order: 3; width: 100%; justify-content: space-around; gap: .3rem; }
+  .hero:not(.ready) nav { order: 3; width: 100%; flex-wrap: wrap; justify-content: space-around; gap: .3rem; }
   .hero:not(.ready) nav a { font-size: .85rem; }
   .hero.ready nav a { font-size: 1.15rem; padding-block: .8rem; }
   .about-inner { grid-template-columns: 1fr; gap: 1rem; }

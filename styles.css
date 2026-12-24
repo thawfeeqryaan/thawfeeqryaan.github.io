@@ -21,6 +21,7 @@
   --paper: #fcebd4;
   --ink: #241309;
   --blue: #4777f4;
+  --panel: #416dea;
   --lime: #dcfb65;
   --white: #fffdf6;
   --head: Anton, Impact, "Arial Narrow", sans-serif;
@@ -224,7 +225,7 @@ h1 {
 @keyframes drift { to { transform: translateX(-100%); } }
 .wall::after {
   content: ""; position: absolute; inset: 0;
-  background: linear-gradient(#121111 0%, transparent 25%, transparent 70%, #121111 100%);
+  background: linear-gradient(#121111 0%, #121111e6 8%, transparent 27%, transparent 68%, #121111ed 88%, #121111 100%);
 }
 .wall-hint {
   position: absolute; top: calc(100% + 1rem); left: 50%; transform: translateX(-50%);
@@ -241,13 +242,13 @@ h1 {
 
 /* About and skills */
 .blue-section {
-  position: relative; background: var(--blue);
+  position: relative; background: var(--panel);
   color: var(--white); padding: clamp(4rem, 8vw, 10rem) 0;
   scroll-margin-top: calc(.5 * var(--wave));
 }
 .wave {
   position: absolute; bottom: calc(100% - 1px); left: 0;
-  width: 100%; height: var(--wave); color: var(--blue); pointer-events: none;
+  width: 100%; height: var(--wave); color: var(--panel); pointer-events: none;
 }
 .about-inner { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 6vw; }
 .about-copy p, .project-note { font-size: clamp(1.1rem, 1.64vw, 1.65rem); line-height: 1.48; }
@@ -332,7 +333,7 @@ footer h2 span { color: var(--blue); }
 .footer-row a:last-child { margin-left: auto; }
 
 /* Below-the-fold motion only runs when a section enters the viewport. */
-.reveal.waiting { opacity: 0; transform: translateY(28px); }
+.reveal.waiting:not(:focus-within) { opacity: 0; transform: translateY(28px); }
 .reveal.seen { animation: rise .72s cubic-bezier(.17,.83,.32,1) both; }
 @keyframes rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
 
@@ -376,25 +377,31 @@ footer h2 span { color: var(--blue); }
   .project-copy { max-width: 100%; }
   .credentials h2, .about-copy h2, .skills h2 { font-size: 15vw; }
 }
+/* Four short lines fit portrait screens without squeezing any words. */
+@media (max-width: 650px), (max-width: 1100px) and (max-aspect-ratio: 7/8) {
+  h1 { font-size: min(21.35vw, 11.25svh); line-height: 1.02; letter-spacing: -.012em; }
+  .headline-line { white-space: normal; }
+  .headline-line:first-child .word, .headline-line:last-child .word:last-child { display: block; }
+}
+@media (min-width: 651px) and (max-width: 1100px) and (max-aspect-ratio: 7/8) {
+  h1 { font-size: min(18.7vw, 12svh); }
+  .switch { --size: min(29vw, 22svh); }
+  .intro { font-size: 1.2rem; max-width: 29em; }
+}
 @media (max-width: 650px) {
   .masthead { padding-block: 1rem; gap: .6rem; }
   .identity { font-size: clamp(1.06rem, 4.8vw, 1.4rem); gap: .4rem; }
   .contact-link { font-size: .875rem; min-height: 44px; padding: .7em 1.15em; }
   .contact-link .icon { display: none; }
-  .hero { padding-bottom: 2.4rem; }
+  .hero { padding-bottom: 2.65rem; }
   .hero-main { padding-block: 1.3rem; }
-  h1 { font-size: min(21.35vw, 11.25svh); line-height: 1.02; letter-spacing: -.012em; }
-  .headline-line { white-space: normal; }
-  .headline-line .word:first-child::after { content: none; }
-  .headline-line:first-child .word { display: block; }
-  .headline-line:last-child .word:last-child { display: block; }
   .intro { font-size: 1rem; max-width: 25rem; }
   .switch { --size: clamp(8.4rem, 37vw, 11.4rem); }
   .switch-area { margin-block: 2rem 2.4rem; }
   .hint { width: 64%; left: 105%; top: -12%; }
   .rays { top: 24%; width: 20%; right: 107%; }
   .socials { gap: .35rem; }
-  .socials a { width: 42px; height: 42px; }
+  .socials a { width: 44px; height: 44px; }
   .scroll-link { font-size: .86rem; gap: .5rem; }
   .ticker { font-size: 11svh; }
   .bands { width: 175%; }
@@ -427,6 +434,7 @@ footer h2 span { color: var(--blue); }
 }
 @media (max-height: 570px) and (orientation: landscape) {
   h1 { font-size: 10.75vw; }
+  .headline-line:first-child .word, .headline-line:last-child .word:last-child { display: inline-block; }
   .switch-area { margin-block: 1.4rem 2rem; }
   .hero-main { padding-block: .4rem; }
   .ticker { font-size: max(14svh,5rem); }
@@ -434,7 +442,7 @@ footer h2 span { color: var(--blue); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .reveal.waiting { opacity: 1; transform: none; }
+  .reveal.waiting:not(:focus-within) { opacity: 1; transform: none; }
   .ticker-group { transform: translateX(-30%); }
   .ticker:nth-child(even) .ticker-group { transform: translateX(-65%); }
 }

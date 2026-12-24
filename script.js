@@ -66,7 +66,11 @@ function setMenu(open) {
   menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
   navigation.classList.toggle('open', open);
 }
-menu.addEventListener('click', () => setMenu(!navigation.classList.contains('open')));
+menu.addEventListener('click', event => {
+  const open = !navigation.classList.contains('open');
+  setMenu(open);
+  if (open && event.detail === 0) navigation.querySelector('a').focus();
+});
 document.addEventListener('click', event => {
   if (!menu.contains(event.target)) setMenu(false);
   if (event.target.closest('a[href^="#"]')) setSkills(false);

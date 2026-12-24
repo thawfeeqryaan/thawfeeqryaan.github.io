@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcebd4">
+  <title>Taufiq Rayan T — Cybersecurity Student</title>
+  <meta name="description" content="I’m Taufiq Rayan T, a cybersecurity student exploring networks and cloud security. Take a look at my Jio Set-Top Box Home Lab, skills and certificates.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/work-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to about me</a>
+  <!-- Reusable icons for the contact links. -->
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2.5" y="4.5" width="19" height="15" rx="3"/>
+      <path d="m3.5 6 8.5 7L20.5 6"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .9C5.75.9.7 5.96.7 12.2c0 5 3.24 9.23 7.73 10.72.57.11.77-.24.77-.54v-2.1c-3.15.68-3.81-1.34-3.81-1.34-.51-1.31-1.25-1.66-1.25-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.16 1.74 1.16 1.01 1.73 2.65 1.23 3.3.94.1-.74.39-1.24.71-1.52-2.51-.29-5.15-1.26-5.15-5.59 0-1.24.44-2.25 1.16-3.04-.12-.28-.5-1.43.11-3 0 0 .95-.3 3.11 1.16a10.83 10.83 0 0 1 5.67 0c2.15-1.46 3.1-1.16 3.1-1.16.62 1.57.23 2.72.12 3 .72.79 1.16 1.8 1.16 3.04 0 4.34-2.65 5.3-5.17 5.58.41.35.77 1.04.77 2.11v3.11c0 .3.2.65.78.54a11.3 11.3 0 0 0 7.69-10.72C23.32 5.96 18.25.9 12 .9Z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.2 1h17.6A2.2 2.2 0 0 1 23 3.2v17.6a2.2 2.2 0 0 1-2.2 2.2H3.2A2.2 2.2 0 0 1 1 20.8V3.2A2.2 2.2 0 0 1 3.2 1Zm1.1 8.5h3.2v10H4.3zm1.6-5.3a1.85 1.85 0 1 0 0 3.7 1.85 1.85 0 1 0 0-3.7Zm3.7 5.3v10h3.2v-5c0-1.3.3-2.55 1.86-2.55 1.54 0 1.64 1.4 1.64 2.64v4.91h3.2v-5.52c0-2.7-.58-4.72-3.7-4.72-1.49 0-2.5.82-3.02 1.63V9.5Z"/>
+    </symbol>
+    <symbol id="copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="13" height="13" rx="3"/>
+      <path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8c0 1.1.9 2 2 2"/>
+    </symbol>
+  </svg>
+
+  <!-- HOME. Change the display name, title, headline and short introduction here. -->
+  <div class="hero" id="home">
+    <header class="masthead">
+      <a class="identity" href="#home">
+        <img width="42" height="42" src="mark.svg" alt="">
+        <span>Taufiq Rayan T</span>
+      </a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#project">Project</a>
+        <a href="#certificates">Certificates</a>
+      </nav>
+      <a href="#contact" class="contact-link"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span></button>
+    </header>
+
+    <div class="hero-main">
+      <div class="headline-wrap">
+        <h1><span class="headline-line">Exploring networks</span>
+          <span class="headline-line">&amp; cloud security<span class="period">.</span></span></h1>
+      </div>
+      <!-- Press this switch to reveal the moving wall of skills. -->
+      <div class="wall" hidden aria-hidden="true"><div class="bands"></div></div>
+      <div class="switch-area">
+        <div class="switch-wrap">
+          <svg class="rays" aria-hidden="true" viewBox="0 0 72 94" fill="none">
+            <path d="M56 28 Q40 13 33 7 M43 50 Q22 46 5 46 M56 71 Q44 78 33 88"/>
+          </svg>
+          <button type="button" class="switch" role="switch" aria-label="Show animated skills" aria-checked="false" hidden>
+            <span class="knob">
+              <svg class="smile" viewBox="0 0 100 100" aria-hidden="true">
+                <g fill="currentColor"><ellipse cx="36" cy="37" rx="4.6" ry="10.5"/><ellipse cx="64" cy="37" rx="4.6" ry="10.5"/></g>
+                <path d="M22 56c4 24 45 32 56 0M18 57l6-3m52 0 6 3" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span>
+          </button>
+          <a class="no-js-link" href="#skills">View skills</a>
+          <!-- Hand-lettered “Flip me!” annotation. -->
+          <svg class="hint" aria-hidden="true" viewBox="0 0 164 105" fill="none">
+            <g transform="translate(29 16) rotate(-9 57 20)" stroke-width="3.3">
+              <path d="M1 8Q12 4 23 4M11 6Q6 23 5 33M5 21L19 17M32 1Q21 47 32 29M41 17Q33 43 44 29M44 8l1-2M53 16Q51 25 47 43M51 25C61 8 71 18 61 28Q55 35 51 31"/>
+              <path d="M79 17 75 33C86 11 92 10 86 32 98 10 103 13 98 27Q96 36 105 29M107 26C127 20 117 8 110 19Q99 40 121 28M134 3l-6 20M127 31l-.3 1"/>
+            </g>
+            <path stroke-width="2.8" d="M124 59c-8 25-41 40-53 25-9-13 14-20 14-8-1 16-40 26-72 1m4 15L9 74l21 1"/>
+          </svg>
+        </div>
+        <span class="wall-hint" hidden>Flip back to return</span>
+      </div>
+      <p class="intro">I’m <strong>Taufiq Rayan T</strong>, a cybersecurity student interested in Linux, network debugging and reverse engineering.</p>
+    </div>
+
+    <div class="hero-foot">
+      <a class="scroll-link" href="#about"><span class="mouse" aria-hidden="true"></span>Scroll to explore</a>
+      <div class="socials">
+        <a href="https://github.com/thawfeeqryaan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+        <a href="https://www.linkedin.com/in/thawfeeqryaan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ABOUT AND SKILLS. The moving version also reads these skill names. -->
+    <section class="blue-section" id="about">
+      <svg class="wave" viewBox="0 0 1440 108" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#93b7ff" d="M0 29C144-4 229 92 396 46S610-2 756 43s189 33 344-15S1308 64 1440 36V109H0Z"/>
+        <path fill="#6599ff" d="M0 35C146 5 219 104 396 55s220-48 360-2 215 23 344-15 204 35 340 7v64H0Z"/>
+        <path fill="currentColor" d="M0 43C146 10 250 107 396 63S606 10 756 60s201 38 344-10 211 35 340 3v56H0Z"/>
+      </svg>
+      <div class="about-inner wrap">
+        <div class="about-copy reveal">
+          <h2>About me</h2>
+          <p>I’m studying Computer Science and Engineering with a focus on Cyber Security at B. S. Abdur Rahman Crescent Institute of Science and Technology.</p>
+          <p>I enjoy debugging networks in the lab. I’m also interested in reverse engineering and how cloud services control access.</p>
+        </div>
+        <div class="flower" aria-hidden="true">
+          <svg viewBox="0 0 430 430">
+            <defs><g id="petal">
+              <path d="M215 194C128 138 148 8 215 8s87 130 0 186Z" fill="#fffdf7" stroke="#20150f" stroke-width="3.4"/>
+              <path d="M215 41v122" fill="none" stroke="#d4d2c8" stroke-width="2.4" stroke-linecap="round"/>
+            </g></defs>
+            <g class="petals">
+              <use href="#petal"/><use href="#petal" transform="rotate(45 215 215)"/>
+              <use href="#petal" transform="rotate(90 215 215)"/><use href="#petal" transform="rotate(135 215 215)"/>
+              <use href="#petal" transform="rotate(180 215 215)"/><use href="#petal" transform="rotate(225 215 215)"/>
+              <use href="#petal" transform="rotate(270 215 215)"/><use href="#petal" transform="rotate(315 215 215)"/>
+            </g>
+            <circle cx="215" cy="215" r="70" stroke="#20150f" stroke-width="3.4" fill="#ffe553"/>
+            <g fill="#20150f" transform="rotate(12 215 215)">
+              <ellipse cx="198" cy="202" rx="5" ry="12"/><ellipse cx="232" cy="202" rx="5" ry="12"/>
+              <path d="M183 226c9 28 55 28 64 0" fill="none" stroke="#20150f" stroke-width="5" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+        <div class="skills reveal" id="skills">
+          <h2>Skills</h2>
+          <ul class="skill-list">
+            <li>Linux</li><li>Network debugging</li><li>AWS fundamentals</li>
+            <li>IP addressing</li><li>Subnetting</li><li>Lab testing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECT. Change the description or add a repository link here. -->
+    <section id="project" class="project wrap">
+      <div class="project-art reveal">
+        <img src="home-lab.svg" loading="lazy" alt="Illustration of a Jio set-top box connected to a network cable." width="760" height="620">
+      </div>
+      <div class="project-copy reveal">
+        <p class="eyebrow">Featured project</p>
+        <h2>Jio Set-Top Box<br>Home Lab</h2>
+        <p class="project-note">My home lab is built around a Jio set-top box. Curious about the setup?</p>
+        <a class="action" href="mailto:thawfeeqryaan@gmail.com?subject=Jio%20Set-Top%20Box%20Home%20Lab"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Ask about the lab</a>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES. Keep private validation numbers out of this public file. -->
+    <section id="certificates" class="credentials">
+      <div class="wrap">
+        <h2 class="reveal">Certificates</h2>
+        <ul class="certificate-list">
+          <li class="reveal">
+            <a href="https://aws.amazon.com/verification" target="_blank" rel="noopener noreferrer">
+              <span class="badge aws" aria-hidden="true">aws<svg viewBox="0 0 52 15"><path d="M2 2Q24 17 46 3M40 3Q45 1 49 2Q49 7 46 10"/></svg></span>
+              <span class="award"><strong>AWS Certified Cloud Practitioner</strong><span>Amazon Web Services</span></span>
+              <time datetime="2026-11-22">22 Nov 2026</time>
+              <span class="verify">AWS verification</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://coursera.org/verify/professional-cert/SI64JPE0R2BU" target="_blank" rel="noopener noreferrer">
+              <span class="badge ms" aria-hidden="true"><span></span></span>
+              <span class="award"><strong>Microsoft Cybersecurity Analyst Professional Certificate</strong><span>Microsoft via Coursera</span></span>
+              <time datetime="2026-11-03">3 Nov 2026</time>
+              <span class="verify">View certificate</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://media.geeksforgeeks.org/courses/certificates/00dba35030482723530e433d5313ac42.pdf" target="_blank" rel="noopener noreferrer">
+              <span class="badge gfg" aria-hidden="true">GfG</span>
+              <span class="award"><strong>Complete IP Addressing and Subnetting Course</strong><span>GeeksforGeeks</span></span>
+              <span class="duration">4-week course</span>
+              <span class="verify">View PDF</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT. When changing an address, update all occurrences in this file. -->
+  <footer id="contact">
+    <div class="wrap">
+      <h2 class="reveal">Let’s connect<span>.</span></h2>
+      <div class="email-line">
+        <a id="email" href="mailto:thawfeeqryaan@gmail.com">thawfeeqryaan@gmail.com</a>
+        <button class="copy" type="button" aria-label="Copy email address" title="Copy email address" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+        <span class="copy-status" role="status"></span>
+      </div>
+      <div class="footer-row">
+        <a href="https://github.com/thawfeeqryaan" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+        <a href="https://www.linkedin.com/in/thawfeeqryaan" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+        <a href="#home">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

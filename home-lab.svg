@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" fill="none">
+  <title>Home lab illustration</title>
+  <defs>
+    <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#8f4f08" opacity=".38"/>
+    </pattern>
+    <path id="wire" d="M543 247c58-33 90-53 65-87-21-28-93 0-122-31-41-45 74-96 149-70s121 51 170 18"/>
+    <path id="spark" d="M0-39C3-13 9-4 31 0 8 5 3 14 0 39-4 15-7 6-31 0-7-5-3-13 0-39Z"/>
+    <path id="base" d="M172 285 435 155q19-10 42 1l172 92q34 18-3 39L385 428q-23 12-45 1L169 329q-39-23 3-44Z"/>
+    <g id="slot" stroke="#0d0f18" stroke-width="7" stroke-linecap="round">
+      <path d="m0 0 34-18m-22 25 34-18m-21 25 34-18m-22 25 34-18m-21 25 34-18m-22 25 34-18m-21 25 34-18"/>
+    </g>
+  </defs>
+  <path fill="#ffcc55" d="M0 0h760v620H0z"/>
+  <path fill="url(#dots)" d="M0 0h760v620H0z"/>
+  <g stroke-linecap="round">
+    <use href="#wire" stroke="#22190d" stroke-width="27"/>
+    <use href="#wire" stroke="#fdf7ea" stroke-width="19"/>
+    <use href="#wire" stroke="#c9c3bf" stroke-width="6" transform="translate(0 5)"/>
+    <g transform="translate(127 117) rotate(-20)" stroke="#27190f" stroke-width="8">
+      <path d="M-62 1Q0-57 62 1M-42 24Q0-14 42 24M-20 47Q0 30 20 47"/>
+      <circle cy="67" r="5" fill="#241309"/>
+    </g>
+    <g stroke="#17140f" stroke-width="4.5" stroke-linejoin="round">
+      <use href="#base" transform="translate(-17 86)" fill="#c58d33" opacity=".7" stroke="none"/>
+      <path fill="#1d2130" d="m151 305 513-40v62q0 16-19 25L385 493q-23 12-45 1L169 394q-18-11-18-22Z"/>
+      <path fill="#0e1120" d="M364 414 664 266v61q0 16-19 25L385 493q-12 6-21 6Z"/>
+      <path d="M369 444q11 0 22-7l253-137" stroke="#35394b" stroke-width="3"/>
+      <path d="m166 349 169 98" stroke="#383d50" stroke-width="3"/>
+      <use href="#base" fill="#363b52"/>
+      <path d="M165 308q0 4 12 11l168 98q17 9 36 0l256-137" stroke="#686d84" stroke-width="3"/>
+      <use href="#slot" x="221" y="291"/>
+      <use href="#slot" x="307" y="342"/>
+      <g transform="matrix(.99 .54 -.99 .54 438 273)" stroke="none">
+        <circle r="61" fill="#4a77fa"/>
+        <text font-family="Arial,sans-serif" font-weight="bold" font-size="66" x="-49" y="21" fill="white">Jio</text>
+      </g>
+      <path d="m413 447 22-12" stroke="#97fb55" stroke-width="8"/>
+      <path d="m574 354 50-27v18l-50 27z" fill="#040813" stroke="#414052" stroke-width="3"/>
+      <path d="m582 356 34-18" stroke="#4777f4" stroke-width="5"/>
+      <use href="#spark" fill="#fff8e3" x="125" y="457"/>
+      <use href="#spark" fill="#fff8e3" transform="translate(590 483)scale(1.2)"/>
+      <use href="#spark" fill="#fff8e3" transform="translate(647 433)scale(.48)"/>
+    </g>
+    <path d="m253 125 16 28m20-66 11 47m42-29-9 23M457 518l-4 33m40-44 15 39m11-62 24 15" stroke="#211608" stroke-width="7"/>
+  </g>
+</svg>

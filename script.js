@@ -7,6 +7,8 @@
   const mobile = matchMedia('(max-width: 800px)');
   const desktopPointer = matchMedia('(min-width: 801px) and (pointer: fine) and (hover: hover)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  // Read the preference once per change, outside the canvas loop.
+  let prefersReduced = reduced.matches;
   const dataSaver = navigator.connection?.saveData;
   const gsap = window.gsap, ScrollTrigger = window.ScrollTrigger;
   const available = !!(gsap && ScrollTrigger);
@@ -14,7 +16,7 @@
   const fraction = value => clamp(0, value, 1);
   let paused = Boolean(dataSaver);
   try { paused ||= sessionStorage.getItem('motion') === 'off'; } catch { /* local files */ }
-  const moving = () => !paused && !reduced.matches;
+  const moving = () => !paused && !prefersReduced;
   root.classList.add('has-js');
   root.classList.toggle('still', !moving());
 
@@ -478,7 +480,7 @@
     resetTracks();
     const on=moving();
     root.classList.toggle('still', !on);
-    motion.hidden = reduced.matches;
+    motion.hidden = prefersReduced;
     const label = on ? 'Pause motion' : 'Play motion';
     motion.setAttribute('aria-label',label);
     motion.lastElementChild.textContent = label;
@@ -498,7 +500,10 @@
     try { sessionStorage.setItem('motion',paused?'off':'on'); } catch { /* no session storage */ }
     updateMotion();
   });
-  reduced.addEventListener('change', updateMotion);
+  reduced.addEventListener('change', event => {
+    prefersReduced = event.matches;
+    updateMotion();
+  });
   let changeFrame=0;
   const reflow = () => {
     cancelAnimationFrame(changeFrame);

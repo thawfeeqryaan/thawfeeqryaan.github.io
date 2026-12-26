@@ -3,213 +3,369 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fcebd4">
-  <title>Taufiq Rayan T — Cybersecurity Student</title>
-  <meta name="description" content="I’m Taufiq Rayan T, a cybersecurity student exploring networks and cloud security. Take a look at my Jio Set-Top Box Home Lab, skills and certificates.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <title>Taufiq Rayan T — AI &amp; Cloud Security</title>
+  <meta name="description" content="Cybersecurity student in Chennai exploring AI and cloud security. See Taufiq’s Jio home lab, bilingual voice assistant, Arduino radar and credentials. Open to internships.">
   <link rel="canonical" href="https://thawfeeqryaan.github.io/">
-  <meta property="og:title" content="Taufiq Rayan T — Cybersecurity Student">
-  <meta property="og:description" content="Exploring networks and cloud security. Visit my Jio Set-Top Box Home Lab, skills and certificates.">
-  <meta property="og:type" content="website">
+  <meta property="og:title" content="Taufiq Rayan T — AI &amp; Cloud Security">
+  <meta property="og:description" content="Inside my home lab, from a set-top box that refused to connect to a voice assistant learning Tanglish.">
   <meta property="og:url" content="https://thawfeeqryaan.github.io/">
-  <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/work-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://thawfeeqryaan.github.io/assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Taufiq Rayan T, AI and cloud security. A dark metallic cube under a stream of liquid chrome.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Taufiq Rayan T">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="preload" as="font" href="fonts/inter.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/core.webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
 </head>
-<body>
-  <a class="skip" href="#about">Skip to about me</a>
-  <!-- Reusable icons for the contact links. -->
-  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="mail" viewBox="0 0 24 24">
-      <rect x="2.5" y="4.5" width="19" height="15" rx="3"/>
-      <path d="m3.5 6 8.5 7L20.5 6"/>
-    </symbol>
-    <symbol id="github" viewBox="0 0 24 24">
-      <path fill="currentColor" stroke="none" d="M12 .9C5.75.9.7 5.96.7 12.2c0 5 3.24 9.23 7.73 10.72.57.11.77-.24.77-.54v-2.1c-3.15.68-3.81-1.34-3.81-1.34-.51-1.31-1.25-1.66-1.25-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.16 1.74 1.16 1.01 1.73 2.65 1.23 3.3.94.1-.74.39-1.24.71-1.52-2.51-.29-5.15-1.26-5.15-5.59 0-1.24.44-2.25 1.16-3.04-.12-.28-.5-1.43.11-3 0 0 .95-.3 3.11 1.16a10.83 10.83 0 0 1 5.67 0c2.15-1.46 3.1-1.16 3.1-1.16.62 1.57.23 2.72.12 3 .72.79 1.16 1.8 1.16 3.04 0 4.34-2.65 5.3-5.17 5.58.41.35.77 1.04.77 2.11v3.11c0 .3.2.65.78.54a11.3 11.3 0 0 0 7.69-10.72C23.32 5.96 18.25.9 12 .9Z"/>
-    </symbol>
-    <symbol id="linkedin" viewBox="0 0 24 24">
-      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.2 1h17.6A2.2 2.2 0 0 1 23 3.2v17.6a2.2 2.2 0 0 1-2.2 2.2H3.2A2.2 2.2 0 0 1 1 20.8V3.2A2.2 2.2 0 0 1 3.2 1Zm1.1 8.5h3.2v10H4.3zm1.6-5.3a1.85 1.85 0 1 0 0 3.7 1.85 1.85 0 1 0 0-3.7Zm3.7 5.3v10h3.2v-5c0-1.3.3-2.55 1.86-2.55 1.54 0 1.64 1.4 1.64 2.64v4.91h3.2v-5.52c0-2.7-.58-4.72-3.7-4.72-1.49 0-2.5.82-3.02 1.63V9.5Z"/>
-    </symbol>
-    <symbol id="copy" viewBox="0 0 24 24">
-      <rect x="8" y="8" width="13" height="13" rx="3"/>
-      <path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8c0 1.1.9 2 2 2"/>
-    </symbol>
+<body id="home">
+  <a class="skip" href="#about">Skip to About</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="up-right" viewBox="0 0 20 20"><path d="M3.5 16.5 16.5 3.5M4 3.5h12.5V16"/></symbol>
+    <symbol id="copy-icon" viewBox="0 0 20 20"><rect x="7" y="7" width="10.5" height="10.5" rx="1.5"/><path d="M13 4.5v-1A1.5 1.5 0 0 0 11.5 2H3.8A1.8 1.8 0 0 0 2 3.8v7.7A1.5 1.5 0 0 0 3.5 13h1"/></symbol>
+    <symbol id="mark" viewBox="0 0 28 28"><path fill="currentColor" d="M0 0h8v8H0zm10 0h8v8h-8zm10 0h8v8h-8zM10 10h8v8h-8zm0 10h8v8h-8z"/><path fill="#ff433b" d="M20 10h8v8h-8z"/></symbol>
   </svg>
 
-  <!-- HOME. Change the display name, title, headline and short introduction here. -->
-  <div class="hero" id="home">
-    <header class="masthead">
-      <a class="identity" href="#home">
-        <img width="42" height="42" src="mark.svg" alt="">
-        <span>Taufiq Rayan T</span>
+  <header class="hero" aria-label="Introduction">
+    <div class="masthead">
+      <a class="signature" href="#home" aria-label="Taufiq Rayan T, home">
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <span>Taufiq Rayan T<small>AI &amp; Cloud Security</small></span>
       </a>
       <nav id="navigation" aria-label="Main">
         <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#project">Project</a>
+        <a href="#projects">Projects</a>
         <a href="#certificates">Certificates</a>
-        <a href="Taufiq-Rayan-T-Resume.pdf" target="_blank" rel="noopener" type="application/pdf" title="Open my resume as a PDF in a new tab">Resume</a>
+        <a href="Taufiq-Rayan-T-Resume.pdf" target="_blank" rel="noopener" type="application/pdf">Résumé <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
       </nav>
-      <a href="#contact" class="contact-link"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span></button>
-    </header>
-
-    <div class="hero-main">
-      <div class="headline-wrap">
-        <h1><span class="headline-line">Exploring networks</span>
-          <span class="headline-line">&amp; cloud security<span class="period">.</span></span></h1>
-      </div>
-      <!-- Press this switch to reveal the moving wall of skills. -->
-      <div class="wall" hidden aria-hidden="true"><div class="bands"></div></div>
-      <div class="switch-area">
-        <div class="switch-wrap">
-          <svg class="rays" aria-hidden="true" viewBox="0 0 72 94" fill="none">
-            <path d="M56 28 Q40 13 33 7 M43 50 Q22 46 5 46 M56 71 Q44 78 33 88"/>
-          </svg>
-          <button type="button" class="switch" role="switch" aria-label="Show animated skills" aria-describedby="skills" aria-checked="false" hidden>
-            <span class="knob">
-              <svg class="smile" viewBox="0 0 100 100" aria-hidden="true">
-                <g fill="currentColor"><ellipse cx="36" cy="37" rx="4.6" ry="10.5"/><ellipse cx="64" cy="37" rx="4.6" ry="10.5"/></g>
-                <path d="M22 56c4 24 45 32 56 0M18 57l6-3m52 0 6 3" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/>
-              </svg>
-            </span>
-          </button>
-          <a class="no-js-link" href="#skills">View skills</a>
-          <!-- Hand-lettered “Flip me!” annotation. -->
-          <svg class="hint" aria-hidden="true" viewBox="0 0 164 105" fill="none">
-            <g transform="translate(29 16) rotate(-9 57 20)" stroke-width="3.3">
-              <path d="M1 8Q12 4 23 4M11 6Q6 23 5 33M5 21L19 17M32 1Q21 47 32 29M41 17Q33 43 44 29M44 8l1-2M53 16Q51 25 47 43M51 25C61 8 71 18 61 28Q55 35 51 31"/>
-              <path d="M79 17 75 33C86 11 92 10 86 32 98 10 103 13 98 27Q96 36 105 29M107 26C127 20 117 8 110 19Q99 40 121 28M134 3l-6 20M127 31l-.3 1"/>
-            </g>
-            <path stroke-width="2.8" d="M124 59c-8 25-41 40-53 25-9-13 14-20 14-8-1 16-40 26-72 1m4 15L9 74l21 1"/>
-          </svg>
-        </div>
-        <span class="wall-hint" hidden>Flip back to return</span>
-      </div>
-      <p class="intro">I’m <strong>Taufiq Rayan T</strong>, a cybersecurity student and AWS Certified Cloud Practitioner.</p>
+      <a class="hot press" href="#contact">Get in touch <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+      <button class="menu" aria-label="Open navigation" type="button" aria-expanded="false" aria-controls="navigation" hidden><i></i><i></i></button>
     </div>
-
-    <div class="hero-foot">
-      <a class="scroll-link" href="#about"><span class="mouse" aria-hidden="true"></span>Scroll to explore</a>
-      <div class="socials">
-        <a href="https://github.com/thawfeeqryaan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
-        <a href="https://www.linkedin.com/in/thawfeeqryaan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
-      </div>
+    <div class="sculpture" aria-hidden="true">
+      <video width="720" height="960" muted loop playsinline disablepictureinpicture preload="none" poster="assets/core.webp" data-film="assets/core.mp4"></video>
     </div>
-  </div>
-
-  <main>
-    <!-- ABOUT AND SKILLS. The moving version also reads these skill names. -->
-    <section class="blue-section" id="about">
-      <svg class="wave" viewBox="0 0 1440 108" preserveAspectRatio="none" aria-hidden="true">
-        <path fill="#93b7ff" d="M0 29C144-4 229 92 396 46S610-2 756 43s189 33 344-15S1308 64 1440 36V109H0Z"/>
-        <path fill="#6599ff" d="M0 35C146 5 219 104 396 55s220-48 360-2 215 23 344-15 204 35 340 7v64H0Z"/>
-        <path fill="currentColor" d="M0 43C146 10 250 107 396 63S606 10 756 60s201 38 344-10 211 35 340 3v56H0Z"/>
-      </svg>
-      <div class="about-inner wrap">
-        <div class="about-copy reveal">
-          <h2>About me</h2>
-          <p>I’m pursuing a B.Tech in Computer Science and Engineering (Cyber Security) at B. S. Abdur Rahman Crescent Institute of Science and Technology.</p>
-          <p>I work with Linux and enjoy debugging networks in the lab. I’m also interested in reverse engineering.</p>
-          <a class="action resume-download" href="Taufiq-Rayan-T-Resume.pdf" download="Taufiq-Rayan-T-Resume.pdf" type="application/pdf">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/>
-              <path d="M14 2v6h6M8 12h8m-8 4h6"/>
-            </svg>
-            Download resume <span>PDF</span>
-          </a>
-        </div>
-        <div class="flower" aria-hidden="true">
-          <svg viewBox="0 0 430 430">
-            <defs><g id="petal">
-              <path d="M215 194C128 138 148 8 215 8s87 130 0 186Z" fill="#fffdf7" stroke="#20150f" stroke-width="3.4"/>
-              <path d="M215 41v122" fill="none" stroke="#d4d2c8" stroke-width="2.4" stroke-linecap="round"/>
-            </g></defs>
-            <g class="petals">
-              <use href="#petal"/><use href="#petal" transform="rotate(45 215 215)"/>
-              <use href="#petal" transform="rotate(90 215 215)"/><use href="#petal" transform="rotate(135 215 215)"/>
-              <use href="#petal" transform="rotate(180 215 215)"/><use href="#petal" transform="rotate(225 215 215)"/>
-              <use href="#petal" transform="rotate(270 215 215)"/><use href="#petal" transform="rotate(315 215 215)"/>
-            </g>
-            <circle cx="215" cy="215" r="70" stroke="#20150f" stroke-width="3.4" fill="#ffe553"/>
-            <g fill="#20150f" transform="rotate(12 215 215)">
-              <ellipse cx="198" cy="202" rx="5" ry="12"/><ellipse cx="232" cy="202" rx="5" ry="12"/>
-              <path d="M183 226c9 28 55 28 64 0" fill="none" stroke="#20150f" stroke-width="5" stroke-linecap="round"/>
-            </g>
-          </svg>
-        </div>
-        <div class="skills reveal" id="skills">
-          <h2>Skills</h2>
-          <ul class="skill-list">
-            <li>Linux</li><li>Network debugging</li><li>AWS fundamentals</li>
-            <li>IP addressing</li><li>Subnetting</li><li>Lab testing</li>
+    <h1><span>I study how systems</span> <span>keep their secrets.</span></h1>
+    <div class="toolbelt" aria-label="Tools and technologies">
+      <div class="tool-label micro">My toolkit</div>
+      <div class="belt-mask">
+        <div class="belt">
+          <ul class="tools">
+            <li><i aria-hidden="true"></i>Python</li>
+            <li class="aws"><i aria-hidden="true"></i><span class="sr-only">Amazon Web Services</span></li>
+            <li><i aria-hidden="true"></i>Linux</li>
+            <li><i aria-hidden="true"></i>docker</li>
+            <li><i aria-hidden="true"></i>GitHub</li>
+            <li><i aria-hidden="true"></i>Arduino</li>
+            <li><i aria-hidden="true"></i><span class="sr-only">C++</span></li>
+            <li><i aria-hidden="true"></i>Wireshark</li>
+            <li><i aria-hidden="true"></i>git</li>
+            <li><i aria-hidden="true"></i>PostgreSQL</li>
           </ul>
         </div>
       </div>
+    </div>
+    <div class="hero-bottom micro">
+      <a href="#about" class="explore"><svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg> Scroll to explore</a>
+      <button type="button" class="motion" hidden aria-label="Pause motion"><i aria-hidden="true"></i><span>Pause motion</span></button>
+    </div>
+  </header>
+
+  <main>
+    <div class="intro-stack">
+      <section id="about" class="about" aria-labelledby="about-title">
+        <div class="about-frame">
+          <div class="bio">
+            <h2 class="tag" id="about-title">About</h2>
+            <p>I’m Taufiq Rayan T, a cybersecurity student in Chennai. I’m interested in who gets access to a system, what they can do inside it, and how those rules change when AI gets involved.</p>
+            <a class="outline press" href="Taufiq-Rayan-T-Resume.pdf" download>Download résumé <svg aria-hidden="true" class="arrow"><use href="#up-right"/></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills" id="skills" aria-labelledby="skills-title">
+        <div class="skill-stage">
+          <div class="chapter"><span>[ 02 / 09 ]</span><h2 id="skills-title">Technical skills</h2></div>
+          <canvas class="terrain" aria-hidden="true"></canvas>
+          <div class="skills-inner wrap">
+            <div class="tool-copy">
+              <h3>Python is where<br>I start.</h3>
+              <p>I write Python to automate repetitive work and use C and C++ when I’m closer to the hardware. For network problems, I like to see the packets for myself.</p>
+              <p>I work across Linux, macOS and Windows. My lab tools include Wireshark, Nmap, Burp Suite and Android Debug Bridge.</p>
+              <a class="outline press" href="#project">Inside my lab <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+            </div>
+            <div class="wheel">
+              <ul class="wheel-list">
+                <li>Python</li><li>Linux</li><li>TCP/IP</li><li>Subnetting</li>
+                <li>Wireshark</li><li>AWS &amp; IAM</li><li>Docker</li><li>C &amp; C++</li><li>Git</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="focus" class="focus" aria-labelledby="focus-title">
+      <div class="chapter"><span>[ 03 / 09 ]</span><h2 id="focus-title">Areas of focus</h2></div>
+      <div class="questions">
+        <h3><span class="tag">My focus</span> The questions I keep <br>coming back to.</h3>
+      </div>
+      <ol class="focus-list">
+        <li>
+          <h4><sup>01</sup>AI security</h4>
+          <p>When an assistant can open apps and run commands, which decisions should stay with the person using it?</p>
+        </li>
+        <li>
+          <h4><sup>02</sup>Cloud security</h4>
+          <p>How little access does a service actually need, and how would I spot an unexpected change in permissions?</p>
+        </li>
+        <li>
+          <h4><sup>03</sup>Network security</h4>
+          <p>What can a packet trace tell me when a device is online but a connection keeps failing?</p>
+        </li>
+      </ol>
     </section>
 
-    <!-- FEATURED PROJECT. Change the description or add a repository link here. -->
-    <section id="project" class="project wrap">
-      <div class="project-art reveal">
-        <img src="home-lab.svg" loading="lazy" alt="Illustration of a Jio set-top box connected to a network cable." width="760" height="620">
-      </div>
-      <div class="project-copy reveal">
-        <p class="eyebrow">Featured project</p>
-        <h2>Jio Set-Top Box<br>Home Lab</h2>
-        <p class="project-note">I use a Jio set-top box for my home lab. Want to talk about the setup?</p>
-        <a class="action" href="mailto:thawfeeqryaan@gmail.com?subject=Jio%20Set-Top%20Box%20Home%20Lab"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Ask about the lab</a>
+    <section id="project" class="feature" aria-labelledby="story-title">
+      <div class="chapter"><span>[ 04 / 09 ]</span><h2 id="story-title">Jio set-top box &nbsp; / &nbsp; Home lab</h2></div>
+      <div class="story wrap">
+        <div class="story-text">
+          <h3>Four hours.<br><span>No debug access.</span></h3>
+          <p>My Jio set-top box was sitting right there on my home network. Why couldn’t I connect to it from my Mac?</p>
+          <p>I checked the connection, looked through Android’s developer settings and tried Android Debug Bridge over TCP/IP. The box refused the connection. Wireless debugging wasn’t available either.</p>
+          <p>The useful part was narrowing down the question. I could reach the device. That told me nothing about whether it would let me debug it.</p>
+          <a class="outline press" href="mailto:thawfeeqryaan@gmail.com?subject=Jio%20home%20lab">Ask about the lab <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+        </div>
+        <figure class="workbench">
+          <img src="assets/lab.webp" alt="An oil painting of a scholar examining an Ethernet cable and a set-top box by lamplight." loading="lazy" width="944" height="1180" decoding="async">
+        </figure>
       </div>
     </section>
 
-    <!-- CERTIFICATES. Keep private validation numbers out of this public file. -->
-    <section id="certificates" class="credentials">
-      <div class="wrap">
-        <h2 class="reveal">Certificates</h2>
-        <ul class="certificate-list">
-          <li class="reveal">
+    <section class="orbit" id="notes" aria-labelledby="notes-title">
+      <div class="orbit-stage">
+        <div class="chapter"><span>[ 05 / 09 ]</span><h2 id="notes-title">Field notes</h2></div>
+        <canvas class="stars" aria-hidden="true"></canvas>
+        <div class="flight past">
+          <h3>Lab<br><span>// Notes</span></h3>
+          <div class="dispatches">
+            <article>
+              <h4>The network</h4>
+              <p>A device can answer on a network and still refuse a particular service. My set-top box did exactly that.</p>
+            </article>
+            <article>
+              <h4>The microphone</h4>
+              <p>I switch between Tamil and English mid-sentence. That’s a much better test for my assistant than a rehearsed command.</p>
+            </article>
+            <article>
+              <h4>The sensor</h4>
+              <p>A distance alone tells half the story. Pair it with the servo angle and the shape of a room starts to appear.</p>
+            </article>
+          </div>
+        </div>
+        <div class="flight future">
+          <h3>Up<br><span>// Next</span></h3>
+          <div class="dispatches">
+            <article>
+              <h4>AWS lab access monitor</h4>
+              <p>My next build. I want to see who accessed a lab account, what changed and when it happened.</p>
+            </article>
+            <article>
+              <h4>Network monitoring</h4>
+              <p>I want to map normal traffic in my home lab before I try to flag anything unusual.</p>
+            </article>
+            <article>
+              <h4>AI for security</h4>
+              <p>Can a model explain a security alert in plain English and point back to the evidence? That’s what I want to test.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects" aria-labelledby="projects-title">
+      <div class="chapter"><span>[ 06 / 09 ]</span><span>Projects</span></div>
+      <div class="section-heading">
+        <h2 id="projects-title">Selected projects</h2>
+        <p>Four projects from my desk in Chennai.</p>
+      </div>
+      <div class="project-shell wrap">
+        <div class="project-rail" hidden>
+          <div class="rail-title">Project index <svg aria-hidden="true"><use href="#mark"/></svg></div>
+          <div class="project-tabs" role="tablist" aria-label="Selected projects" aria-orientation="vertical">
+            <span class="indicator" aria-hidden="true"></span>
+            <button type="button" role="tab" id="tab-alfred" aria-controls="alfred" aria-selected="true"><i></i>ALFRED</button>
+            <button type="button" role="tab" id="tab-radar" aria-controls="radar" aria-selected="false" tabindex="-1"><i></i>Ultrasonic radar</button>
+            <button type="button" role="tab" id="tab-jio" aria-controls="jio" aria-selected="false" tabindex="-1"><i></i>Jio home lab</button>
+            <button type="button" role="tab" id="tab-portfolio" aria-controls="portfolio" aria-selected="false" tabindex="-1"><i></i>Portfolio</button>
+          </div>
+        </div>
+        <div class="project-panels">
+          <div id="alfred" class="project-panel">
+            <div class="brief">
+              <div class="brief-meta micro"><span>01 / 04</span><span>In development</span></div>
+              <h3>ALFRED voice assistant</h3>
+              <p>I want to launch apps on my Intel MacBook Pro by speaking English, Tamil or Tanglish. I’m comparing local and cloud speech tools to see how much audio I can keep on the Mac without slowing it down.</p>
+              <div class="spec micro">Speech recognition &nbsp; / &nbsp; macOS &nbsp; / &nbsp; Automation</div>
+            </div>
+            <img class="artifact" src="assets/alfred.webp" width="940" height="627" loading="lazy" decoding="async" alt="A marble ear listening to a microphone beside a laptop, painted in oils.">
+          </div>
+          <div id="radar" class="project-panel">
+            <div class="brief">
+              <div class="brief-meta micro"><span>02 / 04</span><span>Completed</span></div>
+              <h3>Ultrasonic radar</h3>
+              <p>I mounted an HC-SR04 ultrasonic sensor on an SG90 servo and programmed an Arduino Uno to sweep the room. It sent each angle and distance over a serial connection to Processing, where I drew a live radar-style display.</p>
+              <div class="spec micro">Arduino Uno &nbsp; / &nbsp; C++ &nbsp; / &nbsp; Processing</div>
+            </div>
+            <img class="artifact" src="assets/radar.webp" width="940" height="627" loading="lazy" decoding="async" alt="An illustrated ultrasonic sensor, servo and microcontroller beside a brass armillary sphere.">
+          </div>
+          <div id="jio" class="project-panel">
+            <div class="brief">
+              <div class="brief-meta micro"><span>03 / 04</span><span>Investigation complete</span></div>
+              <h3>Jio set-top box lab</h3>
+              <p>I tested my JHSB200 running JioOS 2.0 on Android 11. ADB access stayed closed. In a separate Docker environment, I ran GenieACS with MongoDB to explore how devices communicate with a management server over TR-069.</p>
+              <a class="spec micro" href="#project">Read the lab story <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+            </div>
+            <img class="artifact" src="assets/network.webp" loading="lazy" decoding="async" width="850" height="567" alt="A painted set-top box with an empty network port and a red Ethernet cable.">
+          </div>
+          <div id="portfolio" class="project-panel">
+            <div class="brief">
+              <div class="brief-meta micro"><span>04 / 04</span><span>Live</span></div>
+              <h3>My portfolio</h3>
+              <p>I use my GitHub Pages portfolio to experiment with motion. I write prompts to prototype ideas with AI, then check that the site still works on a phone, with a keyboard and with animation turned off.</p>
+              <a class="spec micro" href="https://github.com/thawfeeqryaan/thawfeeqryaan.github.io" target="_blank" rel="noopener">View source on GitHub <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+            </div>
+            <img class="artifact site-art" src="assets/preview.jpg" width="1200" height="630" loading="lazy" decoding="async" alt="Taufiq Rayan T, AI and cloud security, next to a cube of liquid chrome.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="credentials" aria-labelledby="credentials-title">
+      <h2 id="credentials-title" class="sr-only">Certificates and training</h2>
+      <div class="marquee" aria-hidden="true">
+        <div class="ribbon">
+          <span>Credentials<i></i>Credentials<i></i></span>
+        </div>
+      </div>
+      <div class="chapter"><span>[ 07 / 09 ]</span><span>Certificates &amp; training</span></div>
+      <div class="proof-sheet">
+        <ol class="proofs wrap">
+          <li data-seal="aws">
             <a href="https://aws.amazon.com/verification" target="_blank" rel="noopener noreferrer">
-              <span class="badge aws" aria-hidden="true">aws<svg viewBox="0 0 52 15"><path d="M2 2Q24 17 46 3M40 3Q45 1 49 2Q49 7 46 10"/></svg></span>
-              <span class="award"><strong>AWS Certified Cloud Practitioner</strong><span>Amazon Web Services</span></span>
-              <time datetime="2026-11-22">22 Nov 2026</time>
-              <span class="verify">AWS verification</span>
+              <span class="award">AWS Certified Cloud Practitioner</span>
+              <small>Amazon Web Services &nbsp;·&nbsp; Nov 2026</small>
+              <span class="proof-action">AWS verification <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></span>
             </a>
           </li>
-          <li class="reveal">
+          <li data-seal="ms">
             <a href="https://coursera.org/verify/professional-cert/SI64JPE0R2BU" target="_blank" rel="noopener noreferrer">
-              <span class="badge ms" aria-hidden="true"><span></span></span>
-              <span class="award"><strong>Microsoft Cybersecurity Analyst Professional Certificate</strong><span>Microsoft via Coursera</span></span>
-              <time datetime="2026-11-03">3 Nov 2026</time>
-              <span class="verify">View certificate</span>
+              <span class="award">Microsoft Cybersecurity Analyst</span>
+              <small>Professional Certificate &nbsp;·&nbsp; Coursera &nbsp;·&nbsp; Nov 2026</small>
+              <span class="proof-action">Certificate <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></span>
             </a>
           </li>
-          <li class="reveal">
+          <li data-seal="ai">
+            <a href="https://coursera.org/verify/7ZH68UGV2UHN" target="_blank" rel="noopener noreferrer">
+              <span class="award">AI and Machine Learning Algorithms and Techniques</span>
+              <small>Microsoft &nbsp;·&nbsp; Coursera &nbsp;·&nbsp; Oct 2026</small>
+              <span class="proof-action">Certificate <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></span>
+            </a>
+          </li>
+          <li data-seal="sql">
+            <div>
+              <span class="award">RDBMS PostgreSQL Training</span>
+              <small>EduPyramids, SINE, IIT Bombay &nbsp;·&nbsp; Apr 2026</small>
+              <span class="proof-action">Training</span>
+            </div>
+          </li>
+          <li data-seal="linux">
+            <div>
+              <span class="award">Linux Training</span>
+              <small>EduPyramids, SINE, IIT Bombay &nbsp;·&nbsp; Apr 2026</small>
+              <span class="proof-action">Training</span>
+            </div>
+          </li>
+          <li data-seal="net">
             <a href="https://media.geeksforgeeks.org/courses/certificates/00dba35030482723530e433d5313ac42.pdf" target="_blank" rel="noopener noreferrer">
-              <span class="badge gfg" aria-hidden="true">GfG</span>
-              <span class="award"><strong>Complete IP Addressing and Subnetting Course</strong><span>GeeksforGeeks</span></span>
-              <span class="duration">4-week course</span>
-              <span class="verify">View PDF</span>
+              <span class="award">Complete IP Addressing and Subnetting Course</span>
+              <small>GeeksforGeeks &nbsp;·&nbsp; 4 weeks</small>
+              <span class="proof-action">View PDF <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></span>
             </a>
           </li>
-        </ul>
+        </ol>
+        <div class="cursor-art" aria-hidden="true">
+          <div class="stamp"><i></i><b></b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="personal" id="personal" aria-labelledby="personal-title">
+      <div class="night">
+        <img src="assets/ride.webp" alt="" loading="lazy" decoding="async" width="1740" height="870">
+      </div>
+      <div class="chapter"><span>[ 08 / 09 ]</span><span>Beyond the lab</span></div>
+      <div class="personal-inner">
+        <h2 id="personal-title">Off the clock.</h2>
+        <div class="after-hours">
+          <p>Give me a book by Albert Camus or a conversation about old motorcycles and I’ll happily lose track of time.</p>
+          <p>My two favourites are the Honda CB750 and the Harley-Davidson Road King. On four wheels, it’s the Dodge Challenger and the Porsche 911 Turbo S.</p>
+          <p>I also play games and spend a surprising amount of my free time getting my computer to do things for me.</p>
+          <a class="outline press" href="mailto:thawfeeqryaan@gmail.com">Say hello <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="chapter"><span>[ 09 / 09 ]</span><span>Contact</span></div>
+      <div class="contact-inner wrap">
+        <h2 id="contact-title">Open to <br>internships.</h2>
+        <dl>
+          <div>
+            <dt>What am I looking for?</dt>
+            <dd>An internship in AI security, cloud security or network security. I’m also interested in reverse engineering and security research.</dd>
+          </div>
+          <div>
+            <dt>Where do I study?</dt>
+            <dd>I’m a third-year B.Tech student in Computer Science and Engineering (Cyber Security) at B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai. I expect to graduate in 2028.</dd>
+          </div>
+          <div>
+            <dt>Which languages?</dt>
+            <dd>English, Tamil and Malayalam. I often switch between Tamil and English, which is why I want ALFRED to understand Tanglish.</dd>
+          </div>
+          <div>
+            <dt>Want to work together?</dt>
+            <dd>I’d love to pair up on a lab project or learn from a mentor. Send me the problem you’re working on.</dd>
+          </div>
+        </dl>
       </div>
     </section>
   </main>
 
-  <!-- CONTACT. When changing an address, update all occurrences in this file. -->
-  <footer id="contact">
-    <div class="wrap">
-      <h2 class="reveal">Let’s connect<span>.</span></h2>
-      <div class="email-line">
-        <a id="email" href="mailto:thawfeeqryaan@gmail.com">thawfeeqryaan@gmail.com</a>
-        <button class="copy" type="button" aria-label="Copy email address" title="Copy email address" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
-        <span class="copy-status" role="status"></span>
+  <footer>
+    <div class="contact-strip">
+      <div class="address">
+        <a href="mailto:thawfeeqryaan@gmail.com" id="email">thawfeeqryaan@gmail.com</a>
+        <button class="copy press" type="button" aria-label="Copy email address" title="Copy email address" hidden><svg class="arrow" aria-hidden="true"><use href="#copy-icon"/></svg></button>
+        <span class="notice micro" role="status"></span>
       </div>
-      <div class="footer-row">
-        <a href="https://github.com/thawfeeqryaan" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
-        <a href="https://www.linkedin.com/in/thawfeeqryaan" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
-        <a href="#home">Back to top</a>
-      </div>
+      <a class="send" href="mailto:thawfeeqryaan@gmail.com">Email me
+        <span aria-hidden="true"><svg class="arrow"><use href="#up-right"/></svg><svg class="arrow"><use href="#up-right"/></svg><svg class="arrow"><use href="#up-right"/></svg></span>
+      </a>
+    </div>
+    <div class="signoff" aria-hidden="true">taufiq</div>
+    <div class="colophon micro">
+      <p>© 2026 &nbsp; Designed &amp; built by Taufiq Rayan T</p>
+      <a rel="noopener noreferrer" target="_blank" href="https://github.com/thawfeeqryaan">GitHub <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+      <a rel="noopener noreferrer" target="_blank" href="https://www.linkedin.com/in/thawfeeqryaan/">LinkedIn <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+      <a href="#home">Back to top <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
     </div>
   </footer>
 </body>

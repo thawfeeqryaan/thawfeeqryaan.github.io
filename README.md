@@ -1,39 +1,45 @@
 # Taufiq Rayan T
 
-[Visit my portfolio](https://thawfeeqryaan.github.io/)
+[Open the portfolio](https://thawfeeqryaan.github.io/) · [Download my résumé](Taufiq-Rayan-T-Resume.pdf)
 
-I’m a cybersecurity student and AWS Certified Cloud Practitioner. This portfolio brings together my Jio Set-Top Box Home Lab, skills and certificates.
+I’m a cybersecurity student in Chennai, exploring AI and cloud security. This is where I share my home lab notes, technical projects, certificates and experiments.
 
-## Run locally
+## Local preview
 
-Download the repository as a ZIP, extract it and open `index.html` in a browser. All site assets, including the fonts, are local. There are no dependencies to install.
-
-For an optional local server, open Terminal in the extracted folder and run the following command.
+Open `index.html` directly or start a local server from the repository folder.
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [the local preview](http://127.0.0.1:8000/). Press Control+C to stop the server.
+Then open [localhost:8000](http://localhost:8000/). The site has no build step, package install, remote embed or API key. GitHub Pages serves the root of `main`.
 
-## Source
+## Updating the site
 
-| File | Purpose |
+| Path | Contents |
 | --- | --- |
-| [index.html](index.html) | Profile, skills, project, credentials and contact links |
-| [Taufiq-Rayan-T-Resume.pdf](Taufiq-Rayan-T-Resume.pdf) | Single-page resume shown in the main menu and available to download under About me |
-| [styles.css](styles.css) | Layout, colors, fonts, animations and mobile breakpoints |
-| [script.js](script.js) | Letter animation, skills switch, mobile menu and scroll effects |
-| [mark.svg](mark.svg) | Site icon and header mark |
-| [home-lab.svg](home-lab.svg) | Original illustration for the featured project |
-| [fonts](fonts/) | Anton and Work Sans with their SIL Open Font Licenses |
+| [index.html](index.html) | Text, links, accessible project panels, training history and social preview metadata |
+| [styles.css](styles.css) | Typography, layout, focus and touch styles, small interactions and reduced motion |
+| [script.js](script.js) | Menu, keyboard navigation, copy action, scroll choreography, mesh and starfield |
+| [assets](assets/) | Original liquid-metal loop and poster, illustrative paintings, tool strip, SVG background and sharing image |
+| [mark.svg](mark.svg) | Site icon |
+| [Taufiq-Rayan-T-Resume.pdf](Taufiq-Rayan-T-Resume.pdf) | Public résumé used by the navigation and download link |
 
-The skill switch reads the list in `index.html`. It also works with the keyboard. Press Escape to return to the introduction. The site honors reduced motion settings.
+Keep each project button’s `aria-controls` value identical to the corresponding panel’s `id`. The order of panels matches the order of buttons. Keep private certificate IDs and non-public documents out of the repository.
 
-GitHub Pages serves the root of the `main` branch. To update the resume, replace the PDF in that folder and keep its filename exactly the same. Both links will use the new version.
+## Motion and access
 
-## Credits
+The opening clip is muted. It pauses off screen. The wireframe and stars draw only while visible. Choose **Pause motion** in the opening section to switch to the static reading layout for the session. The system reduced-motion preference also selects this layout and prevents the video from loading.
 
-The visual direction and switch interaction take inspiration from [Jishnu’s dynamic portfolio](https://github.com/Jishnu09-siuu/Dynamic-Portfolio-Website-) and the GSAP × Webflow showcase it references. The site uses HTML, CSS, SVG and vanilla JavaScript.
+Use Tab to reach the project index, arrow keys to change projects, and Home or End to jump to the first or last one. Escape closes the mobile navigation. All projects remain in the document if JavaScript is disabled.
 
-[Anton](fonts/anton-OFL.txt) and [Work Sans](fonts/work-sans-OFL.txt) are distributed under the SIL Open Font License 1.1.
+## Site credit
+
+Design and development by **Taufiq Rayan T**.
+
+## Third-party resources
+
+- [Inter](fonts/Inter-OFL.txt) is distributed under the SIL Open Font License 1.1.
+- [GSAP and ScrollTrigger](vendor/) include the original license headers. See the [GSAP standard license](https://gsap.com/standard-license/).
+- The toolkit uses [Simple Icons](https://simpleicons.org/) v13.21.0. Product names and marks belong to their owners.
+- The previous version’s [Work Sans](fonts/work-sans-OFL.txt) and [Anton](fonts/anton-OFL.txt) licenses are retained with their respective fonts.

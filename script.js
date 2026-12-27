@@ -82,7 +82,7 @@
         (tab.offsetWidth / w) + ',' + (tab.offsetHeight / h) + ')'
     });
   }
-  function choose(index, focus = false) {
+  function choose(index, source) {
     active = index;
     tabs.forEach((tab, i) => {
       const selected = i === index;
@@ -96,14 +96,25 @@
       panel.tabIndex = selected ? 0 : -1;
     });
     placeIndicator();
-    if (focus) tabs[index].focus({preventScroll:true});
+    if (source === 'keyboard') {
+      const tab = tabs[index];
+      tab.focus({preventScroll:true});
+      const {top, bottom} = tab.getBoundingClientRect();
+      const margin = 8; // Include the focus outline and its offset.
+      const delta = top < margin ? top - margin : Math.max(0, bottom + margin - innerHeight);
+      if (delta) window.scrollBy({top:delta, behavior:'instant'});
+    }
+    if (source) {
+      const hash = '#' + panels[index].id;
+      if (location.hash !== hash) history.replaceState(history.state, '', hash);
+    }
   }
   function linkedTab() {
     const target = panels.findIndex(panel => '#' + panel.id === location.hash);
     if (target !== -1) choose(target);
   }
   tabs.forEach((tab, i) => {
-    tab.addEventListener('click', () => choose(i));
+    tab.addEventListener('click', () => choose(i, 'click'));
     tab.addEventListener('keydown', e => {
       let next;
       if (e.key === 'Home') next = 0;
@@ -112,7 +123,7 @@
       else if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = (i + 1) % tabs.length;
       else return;
       e.preventDefault();
-      choose(next, true);
+      choose(next, 'keyboard');
     });
   });
   choose(0);

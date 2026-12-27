@@ -380,8 +380,10 @@
         for (let g=0;g<2;g++) {
           const progress=(p-g*.5)*2;
           // Staggered depth keeps the copy stationary while the cards pass by.
-          for (let j=0;j<3;j++) {
-            const card = groups[g][j];
+          // Keep the remaining cards in their original animation slots.
+          for (let i=0;i<groups[g].length;i++) {
+            const card = groups[g][i];
+            const j = i + axes[g].length - groups[g].length;
             const compact = w < 820 || w / cardW < 4.3;
             const v = compact ? fraction((progress-.044-j*.205)/.493) : fraction((progress-.054-j*.138)/.632);
             const angle = turns[g][j] * (.74 + .26*Math.cos(v * 2*Math.PI));

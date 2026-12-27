@@ -174,10 +174,6 @@
           <h3>Up<br><span>// Next</span></h3>
           <div class="dispatches">
             <article>
-              <h4>AWS lab access monitor</h4>
-              <p>My next build. I want to see who accessed a lab account, what changed and when it happened.</p>
-            </article>
-            <article>
               <h4>Network monitoring</h4>
               <p>I want to map normal traffic in my home lab before I try to flag anything unusual.</p>
             </article>
@@ -194,7 +190,7 @@
       <div class="chapter"><span>[ 06 / 09 ]</span><span>Projects</span></div>
       <div class="section-heading">
         <h2 id="projects-title">Selected projects</h2>
-        <p>Four projects from my desk in Chennai.</p>
+        <p>Five projects from my desk in Chennai.</p>
       </div>
       <div class="project-shell wrap">
         <div class="project-rail" hidden>
@@ -205,12 +201,13 @@
             <button type="button" role="tab" id="tab-radar" aria-controls="radar" aria-selected="false" tabindex="-1"><i></i>Ultrasonic radar</button>
             <button type="button" role="tab" id="tab-jio" aria-controls="jio" aria-selected="false" tabindex="-1"><i></i>Jio home lab</button>
             <button type="button" role="tab" id="tab-portfolio" aria-controls="portfolio" aria-selected="false" tabindex="-1"><i></i>Portfolio</button>
+            <button type="button" role="tab" id="tab-aws-monitor" aria-controls="aws-monitor" aria-selected="false" tabindex="-1"><i></i>AWS Lab Access Monitor</button>
           </div>
         </div>
         <div class="project-panels">
           <div id="alfred" class="project-panel">
             <div class="brief">
-              <div class="brief-meta micro"><span>01 / 04</span><span>In development</span></div>
+              <div class="brief-meta micro"><span>01 / 05</span><span>In development</span></div>
               <h3>ALFRED voice assistant</h3>
               <p>I want to launch apps on my Intel MacBook Pro by speaking English, Tamil or Tanglish. I’m comparing local and cloud speech tools to see how much audio I can keep on the Mac without slowing it down.</p>
               <div class="spec micro">Speech recognition &nbsp; / &nbsp; macOS &nbsp; / &nbsp; Automation</div>
@@ -219,7 +216,7 @@
           </div>
           <div id="radar" class="project-panel">
             <div class="brief">
-              <div class="brief-meta micro"><span>02 / 04</span><span>Completed</span></div>
+              <div class="brief-meta micro"><span>02 / 05</span><span>Completed</span></div>
               <h3>Ultrasonic radar</h3>
               <p>I mounted an HC-SR04 ultrasonic sensor on an SG90 servo and programmed an Arduino Uno to sweep the room. It sent each angle and distance over a serial connection to Processing, where I drew a live radar-style display.</p>
               <div class="spec micro">Arduino Uno &nbsp; / &nbsp; C++ &nbsp; / &nbsp; Processing</div>
@@ -228,7 +225,7 @@
           </div>
           <div id="jio" class="project-panel">
             <div class="brief">
-              <div class="brief-meta micro"><span>03 / 04</span><span>Investigation complete</span></div>
+              <div class="brief-meta micro"><span>03 / 05</span><span>Investigation complete</span></div>
               <h3>Jio set-top box lab</h3>
               <p>I tested my JHSB200 running JioOS 2.0 on Android 11. ADB access stayed closed. In a separate Docker environment, I ran GenieACS with MongoDB to explore how devices communicate with a management server over TR-069.</p>
               <a class="spec micro" href="#project">Read the lab story <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
@@ -237,12 +234,21 @@
           </div>
           <div id="portfolio" class="project-panel">
             <div class="brief">
-              <div class="brief-meta micro"><span>04 / 04</span><span>Live</span></div>
+              <div class="brief-meta micro"><span>04 / 05</span><span>Live</span></div>
               <h3>My portfolio</h3>
               <p>I use my GitHub Pages portfolio to experiment with motion. I write prompts to prototype ideas with AI, then check that the site still works on a phone, with a keyboard and with animation turned off.</p>
               <a class="spec micro" href="https://github.com/thawfeeqryaan/thawfeeqryaan.github.io" target="_blank" rel="noopener">View source on GitHub <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
             </div>
             <img class="artifact site-art" src="assets/preview.jpg" width="1200" height="630" loading="lazy" decoding="async" alt="Taufiq Rayan T, AI and cloud security, next to a cube of liquid chrome.">
+          </div>
+          <div id="aws-monitor" class="project-panel">
+            <div class="brief">
+              <div class="brief-meta micro"><span>05 / 05</span><span>Working local prototype</span></div>
+              <h3>AWS Lab Access Monitor</h3>
+              <p>I built a Python tool that counts successful and failed sign-ins in simulated AWS CloudTrail logs. When the same known user has three failed sign-ins within five minutes, my minimal web dashboard flags the activity for review. It runs locally without a live AWS connection.</p>
+              <div class="spec micro">9 automated tests passing &nbsp; / &nbsp; Private GitHub repository</div>
+            </div>
+            <img class="artifact site-art" src="assets/aws-lab-access-monitor.png" width="2951" height="2165" loading="lazy" decoding="async" alt="Simulated sign-ins on the dashboard with one successful login, four failures and one review alert for fictional-lab-alpha.">
           </div>
         </div>
       </div>

@@ -4,6 +4,8 @@
 
 I’m a cybersecurity student in Chennai, exploring AI and cloud security. This is where I share my home lab notes, technical projects, certificates and experiments.
 
+I built **AWS Lab Access Monitor**, a working Python prototype that analyzes simulated AWS CloudTrail sign-ins. Its local dashboard shows a review alert when the same known user has three failed sign-ins within five minutes. All nine automated tests pass.
+
 ## Local preview
 
 Open `index.html` directly or start a local server from the repository folder.

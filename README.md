@@ -23,7 +23,7 @@ Then open [localhost:8000](http://localhost:8000/). The site has no build step, 
 | [index.html](index.html) | Text, links, accessible project panels, training history and social preview metadata |
 | [styles.css](styles.css) | Typography, layout, focus and touch styles, small interactions and reduced motion |
 | [script.js](script.js) | Menu, keyboard navigation, copy action, scroll choreography, mesh and starfield |
-| [assets](assets/) | Original liquid-metal loop and poster, illustrative paintings, tool strip, SVG background and sharing image |
+| [assets](assets/) | Original liquid chrome loop and poster, illustrative paintings, tool strip, SVG background and sharing image |
 | [mark.svg](mark.svg) | Site icon |
 | [Taufiq-Rayan-T-Resume.pdf](Taufiq-Rayan-T-Resume.pdf) | Public résumé used by the navigation and download link |
 

@@ -20,7 +20,7 @@
   <meta name="author" content="Taufiq Rayan T">
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="preload" as="font" href="fonts/inter.woff2" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/core.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/mercury.webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
   <script defer src="vendor/gsap.min.js"></script>
   <script defer src="vendor/ScrollTrigger.min.js"></script>
@@ -50,7 +50,7 @@
       <button class="menu" aria-label="Open navigation" type="button" aria-expanded="false" aria-controls="navigation" hidden><i></i><i></i></button>
     </div>
     <div class="sculpture" aria-hidden="true">
-      <video width="720" height="960" muted loop playsinline disablepictureinpicture preload="none" poster="assets/core.webp" data-film="assets/core.mp4"></video>
+      <video width="600" height="800" muted loop playsinline disablepictureinpicture preload="none" poster="assets/mercury.webp" data-film="assets/mercury.mp4"></video>
     </div>
     <h1><span>I study how systems</span> <span>keep their secrets.</span></h1>
     <div class="toolbelt" aria-label="Tools and technologies">
@@ -144,7 +144,9 @@
           <a class="outline press" href="mailto:thawfeeqryaan@gmail.com?subject=Jio%20home%20lab">Ask about the lab <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
         </div>
         <figure class="workbench">
-          <img src="assets/lab.webp" alt="An oil painting of a scholar examining an Ethernet cable and a set-top box by lamplight." loading="lazy" width="944" height="1180" decoding="async">
+          <div class="portrait">
+            <img src="assets/lab.webp" alt="An oil painting of a scholar examining an Ethernet cable and a set-top box by lamplight." loading="lazy" width="944" height="1180" decoding="async">
+          </div>
         </figure>
       </div>
     </section>
@@ -324,8 +326,11 @@
     </section>
 
     <section class="personal" id="personal" aria-labelledby="personal-title">
-      <div class="night">
-        <img src="assets/ride.webp" alt="" loading="lazy" decoding="async" width="1740" height="870">
+      <div class="night" aria-hidden="true">
+        <div class="seascape">
+          <img src="assets/storm.webp" alt="" loading="lazy" decoding="async" width="1774" height="887">
+          <canvas class="weather"></canvas>
+        </div>
       </div>
       <div class="chapter"><span>[ 08 / 09 ]</span><span>Beyond the lab</span></div>
       <div class="personal-inner">
@@ -362,26 +367,33 @@
           </div>
         </dl>
       </div>
+      <div class="connections wrap">
+        <div class="address">
+          <a href="mailto:thawfeeqryaan@gmail.com" id="email">thawfeeqryaan@gmail.com</a>
+          <button class="copy press" type="button" aria-label="Copy email address" title="Copy email address" hidden><svg class="arrow" aria-hidden="true"><use href="#copy-icon"/></svg></button>
+          <span class="notice micro" role="status"></span>
+        </div>
+        <div class="colophon micro">
+          <p>© 2026 &nbsp; Designed &amp; built by Taufiq&nbsp;Rayan&nbsp;T</p>
+          <a rel="noopener noreferrer" target="_blank" href="https://github.com/thawfeeqryaan">GitHub <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+          <a rel="noopener noreferrer" target="_blank" href="https://www.linkedin.com/in/thawfeeqryaan/">LinkedIn <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+          <a href="#home">Back to top <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
+  <footer id="ending">
     <div class="contact-strip">
-      <div class="address">
-        <a href="mailto:thawfeeqryaan@gmail.com" id="email">thawfeeqryaan@gmail.com</a>
-        <button class="copy press" type="button" aria-label="Copy email address" title="Copy email address" hidden><svg class="arrow" aria-hidden="true"><use href="#copy-icon"/></svg></button>
-        <span class="notice micro" role="status"></span>
-      </div>
-      <a class="send" href="mailto:thawfeeqryaan@gmail.com">Email me
+      <a class="invitation" href="mailto:thawfeeqryaan@gmail.com">Let’s work together</a>
+      <a class="send" href="mailto:thawfeeqryaan@gmail.com" aria-label="Here – email Taufiq">Here
         <span aria-hidden="true"><svg class="arrow"><use href="#up-right"/></svg><svg class="arrow"><use href="#up-right"/></svg><svg class="arrow"><use href="#up-right"/></svg></span>
       </a>
     </div>
-    <div class="signoff" aria-hidden="true">taufiq</div>
-    <div class="colophon micro">
-      <p>© 2026 &nbsp; Designed &amp; built by Taufiq Rayan T</p>
-      <a rel="noopener noreferrer" target="_blank" href="https://github.com/thawfeeqryaan">GitHub <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
-      <a rel="noopener noreferrer" target="_blank" href="https://www.linkedin.com/in/thawfeeqryaan/">LinkedIn <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
-      <a href="#home">Back to top <svg class="arrow" aria-hidden="true"><use href="#up-right"/></svg></a>
+    <div class="signoff" aria-hidden="true">
+      <svg viewBox="0 0 1000 296" preserveAspectRatio="none" focusable="false">
+        <text x="-7" y="291" textLength="1006" lengthAdjust="spacingAndGlyphs">taufiq</text>
+      </svg>
     </div>
   </footer>
 </body>

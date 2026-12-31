@@ -507,11 +507,25 @@
         scrollTrigger:{trigger, start:'top bottom', end:'bottom top', scrub:.45}
       });
     }
-    // Keep the lettering behind the scrolling edge until it is fully revealed.
-    gsap.fromTo('.signoff svg', {yPercent:-88}, {
-      yPercent:0, ease:'none',
-      scrollTrigger:{trigger:'.signoff', start:'top bottom', end:'bottom bottom', scrub:true}
-    });
+    // A short phone swipe can skip the entire scroll range of the wordmark.
+    // Play through on entry and re-arm only once it has left the viewport.
+    if (mobile.matches) {
+      const name = $('.signoff');
+      const observer = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) name.classList.remove('arriving');
+        else if (entry.intersectionRatio >= .12) name.classList.add('arriving');
+      }, {threshold:[0, .12]});
+      observer.observe(name);
+      cleanup.push(() => {
+        observer.disconnect();
+        name.classList.remove('arriving');
+      });
+    } else {
+      gsap.fromTo('.signoff svg', {yPercent:-88}, {
+        yPercent:0, ease:'none',
+        scrollTrigger:{trigger:'.signoff', start:'top bottom', end:'bottom bottom', scrub:true}
+      });
+    }
   }
 
   // Deform only the chrome near the pointer. The resting loop stays on the video decoder.

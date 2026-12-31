@@ -570,6 +570,23 @@ a.spec::after { bottom: 0; }
   .flight { margin-bottom: 96px; }
   .warp .flight { margin: 0; }
   .warp .orbit { height: 535svh; }
+  /* A bright rim and soft sheen survive even when a browser disables live blur. */
+  .dispatches article {
+    background:
+      linear-gradient(135deg, #ffffff26, transparent 42%, #ffffff09),
+      linear-gradient(180deg, #19191dbd, #101013eb);
+    border-color: #ffffff42;
+    box-shadow: inset 1px 1px 1px #ffffff38, inset 0 -1px 1px #ffffff12, 0 8px 32px #0005;
+  }
+  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .dispatches article {
+      background:
+        linear-gradient(135deg, #ffffff24, transparent 44%, #ffffff0a),
+        linear-gradient(180deg, #17171b73, #13131736 45%, #0b0b10b8 85%);
+      -webkit-backdrop-filter: blur(11px) saturate(145%);
+      backdrop-filter: blur(11px) saturate(145%);
+    }
+  }
   .warp .dispatches article { width: min(70vw, 270px); min-height: min(65vw, 230px); }
   .section-heading { padding-block: 50px; }
   .project-shell.ready { display: block; }
@@ -598,6 +615,12 @@ a.spec::after { bottom: 0; }
   .address { flex-wrap: wrap; }
   .address { font-size: clamp(16px, 5.25vw, 40px); }
   .send { font-size: 5vw; }
+  .signoff { overflow: hidden; }
+  .signoff.arriving svg { animation: slide-name .88s cubic-bezier(.22,.75,.2,1) both; }
+  @keyframes slide-name {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+  }
   .colophon { flex-wrap: wrap; padding-block: 18px; justify-content: space-between; row-gap: 4px; }
   .colophon p { flex-basis: 100%; line-height: 1.5; }
 }
